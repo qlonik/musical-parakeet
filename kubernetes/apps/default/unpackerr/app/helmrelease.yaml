@@ -23,7 +23,7 @@ spec:
           app:
             image:
               repository: docker.io/golift/unpackerr
-              tag: 0.15.2@sha256:057e34740d26c34d81ec8e2faf8ec11f8dbfc77489b7a42826f52b37e5ee1b6c
+              tag: v1.1.0@sha256:d4896bf1426ed8a0b5fbcc33e7280e90a110b0c3f83c06ab78b9b5d0c1f7a1a4
             env:
               TZ: ${TIMEZONE}
               UN_WEBSERVER_METRICS: "true"
