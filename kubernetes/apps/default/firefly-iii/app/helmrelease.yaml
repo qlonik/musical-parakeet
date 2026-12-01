@@ -16,7 +16,7 @@ spec:
           app:
             image:
               repository: fireflyiii/core
-              tag: version-6.6.3@sha256:4d63328dbc7c60ef5a8269bb2ee89f120b28f88eb0395e4211e23f93fd79337f
+              tag: version-6.7.15@sha256:f394519b738e72e55ad4f99916f30d04c2668709501a7f4267b50288ffe8db37
             env:
               TZ: ${TIMEZONE}
               DEFAULT_LANGUAGE: en_CA
