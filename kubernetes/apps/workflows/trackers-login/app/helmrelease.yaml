@@ -36,7 +36,7 @@ spec:
           app:
             image:
               repository: ghcr.io/puppeteer/puppeteer
-              tag: 24.43.1@sha256:75e3404b1df87e39eec2af9fa95e4e0fdbc5c73fc924aafa1429c89a2a3e8654
+              tag: 26.1.0@sha256:785d2215612f473b45c7969d1ef6128aed8bf716fb9bfa7694bc776e3346aab0
             args:
               - node
               - /home/pptruser/app/script.mjs
