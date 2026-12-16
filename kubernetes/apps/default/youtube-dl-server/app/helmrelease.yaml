@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: nbr23/youtube-dl-server
-              tag: yt-dlp@sha256:b96cd888162d088b5a2e011b03fca1c78c9bbf2e5ed558325330a8420c66af5a
+              tag: yt-dlp@sha256:0c8879e08c9326d78753d783d222803fdefeb03c803b6853a517bf0b7166efab
             env:
               TZ: ${TIMEZONE}
             resources:
