@@ -22,7 +22,7 @@ spec:
           app:
             image:
               repository: public.ecr.aws/docker/library/haproxy
-              tag: 3.3.10-alpine@sha256:29c775f541ba6364ac95de998a8d3d16eb4882470c4fd7bbe8de8315edfdd883
+              tag: 3.5.0-alpine@sha256:e2f143f24f03c0139b94fb8a5bc833e8921c895baec9eb598b643924d51c2e68
             env:
               REDIS_PASSWORD:
                 valueFrom:
