@@ -22,8 +22,11 @@ nodes:
         useSystemDisk: true
         systemDiskSizeGiB: 1024
         extraVolumes: []
-      iface: enp0s31f6
-      macAddr: "34:97:f6:a3:41:d0"
+      ifaces:
+        - name: "enp0s31f6"
+          macAddr: "34:97:f6:a3:41:d0"
+        - name: "enp5s0"
+          macAddr: "00:e0:4c:68:12:b7"
       mtu: 1500
       encryptDisk: false
       kernelModules: []
@@ -39,8 +42,11 @@ nodes:
         useSystemDisk: true
         systemDiskSizeGiB: 256
         extraVolumes: []
-      iface: enp3s0
-      macAddr: "08:9e:01:14:85:42"
+      ifaces:
+        - name: "enp3s0"
+          macAddr: "08:9e:01:14:85:42"
+        - name: "enp0s20u2"
+          macAddr: "8c:ae:4c:b9:a0:08"
       mtu: 1500
       encryptDisk: false
       kernelModules: []
@@ -57,8 +63,9 @@ nodes:
         systemDiskSizeGiB: 100
         extraVolumes:
           - path: "/dev/vdb"
-      iface: ens3
-      macAddr: "00:a0:98:0c:2e:ed"
+      ifaces:
+        - name: "ens3"
+          macAddr: "00:a0:98:0c:2e:ed"
       mtu: 1500
       encryptDisk: false
       kernelModules: []
@@ -74,8 +81,9 @@ nodes:
         useSystemDisk: true
         systemDiskSizeGiB: 500
         extraVolumes: []
-      iface: enp1s0
-      macAddr: "52:54:00:4a:62:28"
+      ifaces:
+        - name: "enp1s0"
+          macAddr: "52:54:00:4a:62:28"
       mtu: 1500
       encryptDisk: false
       kernelModules: []
