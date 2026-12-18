@@ -11,12 +11,15 @@ params:
   net.ipv4.tcp_slow_start_after_idle: "0" # Preserve congestion window after idle
   user.max_user_namespaces: "11255" # User Namespaces
   net.ipv6.conf.all.forwarding: "1" # IPv6 packet forwarding for home-assistant with thread & matter
-  net.ipv6.conf.all.accept_ra: "2" # IPv6 router advertisements for home-assistant with thread & matter
-  net.ipv6.conf.all.accept_ra_rt_info_max_plen: "64" # IPv6 router advertisements for home-assistant with thread & matter
 
-  # `all` settings do not seem to apply to `bond0` and the underlying interface. repeating explicitly.
+  # Both accept_ra settings are needed for IPv6 router advertisements for
+  # home-assistant with thread & matter. Putting these values on either `all`
+  # or `default` namespace does not seem to apply to `bond0` and the underlying
+  # interface, requiring us to specify these explicitly for all interfaces.
   # also see https://github.com/siderolabs/talos/issues/3841, https://github.com/siderolabs/talos/issues/12604
   net.ipv6.conf.bond0.accept_ra: "2"
   net.ipv6.conf.bond0.accept_ra_rt_info_max_plen: "64"
-  net.ipv6.conf.{{ .Node.Data.iface }}.accept_ra: "2"
-  net.ipv6.conf.{{ .Node.Data.iface }}.accept_ra_rt_info_max_plen: "64"
+{{- range .Node.Data.ifaces }}
+  net.ipv6.conf.{{ .name }}.accept_ra: "2"
+  net.ipv6.conf.{{ .name }}.accept_ra_rt_info_max_plen: "64"
+{{- end }}

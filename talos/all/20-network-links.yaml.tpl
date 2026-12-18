@@ -1,16 +1,24 @@
+{{- $ifaces := .Node.Data.ifaces | default list -}}
+{{- range $i, $iface := $ifaces }}
 ---
 apiVersion: v1alpha1
 kind: LinkAliasConfig
-name: ethSel0
+name: {{ printf "ethSel%d" $i }}
 selector:
-  match: glob("{{ .Node.Data.macAddr }}", mac(link.hardware_addr))
+  match: glob("{{ $iface.macAddr | lower }}", mac(link.permanent_addr))
+{{- end }}
 ---
 apiVersion: v1alpha1
 kind: BondConfig
 name: bond0
 links:
-  - ethSel0
-bondMode: active-backup
+{{- range $i, $iface := $ifaces }}
+  - {{ printf "ethSel%d" $i }}
+{{- end }}
+bondMode: 802.3ad
+miimon: 100
+updelay: 200
+downdelay: 200
 mtu: {{ .Node.Data.mtu }}
 addresses:
   - address: "{{ .Node.IP }}/24"
