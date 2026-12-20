@@ -18,7 +18,7 @@ spec:
           app:
             image:
               repository: ghcr.io/home-operations/home-assistant
-              tag: 2026.5.4@sha256:42d1bc5e99ed0ae8f49b72b8994e25e1a6b0f1467ba26c1b959f54ca42541ffd
+              tag: 2026.12.3@sha256:d91ed8a341c85eb2ba9a3df305ebb8d3e906664107a37642d5c987b4f8a126a5
             args:
               - "--log-file"
               - "/config/logs/home-assistant.log"
