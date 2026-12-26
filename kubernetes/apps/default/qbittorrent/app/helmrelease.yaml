@@ -28,7 +28,7 @@ spec:
               - dnsdist
             image:
               repository: ghcr.io/qdm12/gluetun
-              tag: v3.41.1@sha256:1a5bf4b4820a879cdf8d93d7ef0d2d963af56670c9ebff8981860b6804ebc8ab
+              tag: v3.41.4@sha256:b395fc6795b153dbbbee49e30a44b3684dc111e924d4ccdf0b48d9c42a40a3f6
             env:
               TZ: ${TIMEZONE}
               DOT: off
