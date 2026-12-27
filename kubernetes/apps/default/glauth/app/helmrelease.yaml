@@ -19,7 +19,7 @@ spec:
           main:
             image:
               repository: docker.io/glauth/glauth
-              tag: v2.5.0@sha256:7c67e00d7e491a42b23972c9dc0863e517b3c2401d73ff79a8f15254b77be902
+              tag: v2.5.6@sha256:00d36985450b21850fcb474e8be74f74c732e4fc833ec1d7abd830f1517d6b25
             args: ["/app/glauth", "-c", "/config"]
             probes:
               liveness:
