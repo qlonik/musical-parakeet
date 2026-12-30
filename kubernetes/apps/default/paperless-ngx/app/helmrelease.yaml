@@ -52,7 +52,7 @@ spec:
             dependsOn: app
             image:
               repository: docker.io/gotenberg/gotenberg
-              tag: 8.32.0@sha256:a40c5a46b79d812ce2f5e139278163142a054050bfd1e5f162da36d3d11c7138
+              tag: 9.19.1@sha256:ddb764b02da417ecd8c89189d8898779069052ebda192d3db8645df07aaa072d
             # The gotenberg chromium route is used to convert .eml files. We do not
             # want to allow external content like tracking pixels or even javascript.
             args:
