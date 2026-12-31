@@ -19,7 +19,7 @@ spec:
           app:
             image:
               repository: ghcr.io/manyfold3d/manyfold
-              tag: v0.142.0@sha256:5a45d2fce51c96bf02603f0f6b52dd31cbe3855946c4dacc82331195f830d025
+              tag: 0.157.0@sha256:9d8e4f26d167495ed5567c3a8ded12a3bd1698db328fea41c4852e91db64716a
             env:
               TZ: ${TIMEZONE}
               DATABASE_ADAPTER: postgresql
