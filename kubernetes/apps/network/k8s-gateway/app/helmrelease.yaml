@@ -10,6 +10,8 @@ spec:
     name: k8s-gateway
   interval: 1h
   values:
+    image:
+      registry: codefloe.com
     fullnameOverride: k8s-gateway
     domain: "${SECRET_DOMAIN}"
     ttl: 1
